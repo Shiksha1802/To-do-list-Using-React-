@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #b8e0ec;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  background: rgb(243, 247, 247);
+  padding: 20px;
+  margin-top: 50px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  width: 300px;
+}
+
+h1 {
+  text-align: center;
+  color: rgb(36, 52, 57);
+}
+
+.input-section {
+  display: flex;
+  gap: 5px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  background-color: rgb(225, 251, 251);
+  color: rgb(65, 135, 135);
+  font-weight: 500;
+  font-style: italic;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  
+
+}
+
+button {
+  padding: 8px;
+  cursor: pointer;
+  background-color: rgba(179, 244, 244, 0.849);
+  color: rgb(8, 69, 69);
+  font-weight: 600;
+  
+  border: 2px solid rgb(1, 93, 124) ;
+  border-radius: 15px 15px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li span {
+  cursor: pointer;
+}
